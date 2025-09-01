@@ -3,7 +3,7 @@ from random import randint
 class Person:
     user_name = 'Nelyatsyba'
     email = 'nelyatsyba@yandex.ru'
-    password = 'qazwsx123'
+    password = 'Qazwsx123'
 
 class RandomData:
     user_name = 'Тест'
